@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/resolve-uri/)** | **[npm](https://www.npmjs.com/package/@stackline/resolve-uri)** | **[Issues](https://github.com/alexandroit/stackline-resolve-uri/issues)** | **[Repository](https://github.com/alexandroit/stackline-resolve-uri)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/resolve-uri@1.0.2` |
+| Package | `@stackline/resolve-uri@1.0.3` |
 | API target | `@jridgewell/resolve-uri@3.1.2` |
 | Supported Node.js | `>=6.0.0` |
 | License | `MIT` |
